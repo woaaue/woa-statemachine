@@ -1,0 +1,17 @@
+{
+    "name": "Woa.StateMachine",
+    "rootNamespace": "",
+    "references": [
+        "Woa.Container",
+        "UniTask"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
